@@ -6,9 +6,9 @@ Pipe coding tasks straight to Claude Code from your AI agent, routed through any
 
 ```
 ┌─────────────┐     MCP/stdio      ┌──────────────┐   HTTP/JSON    ┌─────────────┐
-│  Hermes     │ ◄─────────────────► │  cc-mcp-     │ ◄────────────► │  Any        │
+│  Hermes     │ ◄─────────────────► │  cc-mcp-     │ ◄───────────► │  Any        │
 │  Agent      │                     │  server.py   │               │  OpenAI-    │
-│  (AI agent) │   8 tools exposed   │              │   /v1/chat/    │  compatible │
+│  (AI agent) │   8 tools exposed   │              │   /v1/chat/   │  compatible │
 └─────────────┘                     │  + wrapper   │   completions │  API        │
                                     └──────────────┘               └─────────────┘
 ```
